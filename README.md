@@ -151,6 +151,7 @@ Use these questions to narrow down the right tool for your setup:
 ### Terminal & CLI Pair Programmers
 
 - [Aider](https://github.com/paul-gauthier/aider) — Command-line AI pair programmer that parses your repository into a Tree-sitter map, edits multiple files, runs lint/test commands, and automatically commits atomic git diffs.
+- [AndCode](https://github.com/yuga-hashimoto/and-code) — Open-source native Android client for OpenCode, Claude Code, OpenAI Codex, and Google Antigravity that runs coding agents on-device in an embedded Linux sandbox or connects to remote servers with full workspace, diff, git, and terminal support.
 - [Avante.nvim](https://github.com/yetone/avante.nvim) — Neovim plugin designed to emulate Cursor AI's multi-file editing capabilities natively in Lua.
 - [Claude Code](https://code.claude.com/docs) — Agentic command-line tool capable of autonomous directory indexing, running bash commands, handling git diffs, and orchestrating complex multi-file refactors.
 - [Cline](https://github.com/cline/cline) — Autonomous coding agent extension for VS Code that executes terminal commands, inspects local browser previews, and requests human-in-the-loop permission.

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-22",
-  "toolCount": 122,
+  "lastUpdated": "2026-12-25",
+  "toolCount": 123,
   "tools": [
     {
       "name": "Antigravity",
@@ -257,6 +257,23 @@
       "client_pricing": "unknown",
       "model_license": null,
       "source": "https://github.com/paul-gauthier/aider"
+    },
+    {
+      "name": "AndCode",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "category": "Terminal & CLI Pair Programmers",
+      "description": "Open-source native Android client for OpenCode, Claude Code, OpenAI Codex, and Google Antigravity that runs coding agents on-device in an embedded Linux sandbox or connects to remote servers with full workspace, diff, git, and terminal support.",
+      "open_source": null,
+      "pricing": "unknown",
+      "license": "Unknown",
+      "maintenance_status": "unknown",
+      "last_verified": null,
+      "metadata_origin": "unknown",
+      "artifact_kind": "tool",
+      "inference_pricing": "unknown",
+      "client_pricing": "unknown",
+      "model_license": null,
+      "source": "https://github.com/yuga-hashimoto/and-code"
     },
     {
       "name": "Avante.nvim",
