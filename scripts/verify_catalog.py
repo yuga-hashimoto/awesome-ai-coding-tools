@@ -23,6 +23,7 @@ CATEGORIES = [
 # Tool metadata overrides and factual catalog data
 # Fields: open_source (bool), pricing (free / freemium / paid), license (str), maintenance_status (active / slow / inactive)
 TOOL_METADATA = {
+    "AI K-Stock Data": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/na77tech-creator/aikstockdata"},
     "Seedream MCP": {"open_source": True, "pricing": "paid", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/AceDataCloud/SeedreamMCP"},
     "Mint Modeler MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcp.mint.gg/docs"},
     "AI Lint": {"open_source": False, "pricing": "freemium", "license": "Personal use free / commercial paid", "maintenance_status": "active", "source": "https://ai-lint.dosaygo.com/"},
@@ -33,6 +34,7 @@ TOOL_METADATA = {
     "Otdano": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://otdano.ru/"},
     "Kite (kite.new)": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://github.com/kitedotnew/kite-agent-plugins"},
     "Kunavo MCP": {"open_source": True, "pricing": "freemium", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/cooldk/kunavo-mcp"},
+    "MartLLM": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://martllm.com/docs/mcp"},
     "Chrome DevTools MCP": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp"},
     "Cloud Alter Ego": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://cloudalterego.cafeboon.com"},
     "code-review-graph": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/tirth8205/code-review-graph"},
@@ -43,6 +45,7 @@ TOOL_METADATA = {
     "AgentsChat": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/swswordholy-tech/AgentsChat"},
     "Althar": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/AltharIDE/althar"},
     "Zaru": {"open_source": True, "pricing": "freemium", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://myzaru.com/"},
+    "Zipline MCP": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://zipline.fast/docs/mcp"},
     "Emisar": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0 / BSL-1.1", "maintenance_status": "active", "source": "https://github.com/AndrewDryga/emisar"},
     "free-llm-api-hub-mcp": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp"},
     "Yunqi Remote Dev Desktop": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://m.mingfeng-mall.xyz/rd.html"},
@@ -70,6 +73,7 @@ TOOL_METADATA = {
     "Tabby": {"open_source": True, "pricing": "freemium", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/TabbyML/tabby"},
     "Aider": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/paul-gauthier/aider"},
     "Avante.nvim": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/yetone/avante.nvim"},
+    "Claude Limit Saver": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/aaqilmohamedkt/claude-limit-saver"},
     "Claude Code": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://code.claude.com/docs"},
     "Cline": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/cline/cline"},
     "Codex CLI": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/openai/codex"},
@@ -99,6 +103,7 @@ TOOL_METADATA = {
     "Shabash": {"open_source": False, "pricing": "free", "license": "Proprietary", "maintenance_status": "active", "source": "https://shaba.sh/"},
     "Sqwakie": {"open_source": False, "pricing": "freemium", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://sqwakie.si/"},
     "Even": {"open_source": False, "pricing": "free", "license": "FSL-1.1-ALv2", "maintenance_status": "active", "source": "https://github.com/evenworkspace/even"},
+    "mcptask.online": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://mcptask.online/runner?language=en"},
     "Super Agent": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://super-agent.team/"},
     "Superagent": {"open_source": True, "pricing": "free", "license": "MIT", "maintenance_status": "active", "source": "https://github.com/pungme/superagent-desktop"},
     "Valo": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://getvalo.dev"},
@@ -130,6 +135,7 @@ TOOL_METADATA = {
     "vLLM": {"open_source": True, "pricing": "free", "license": "Apache-2.0", "maintenance_status": "active", "source": "https://github.com/vllm-project/vllm"},
     "agent-qa": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://vostride.com"},
     "Akii: SEO & AI Search Optimizer": {'open_source': True, 'pricing': 'free', 'license': 'MIT', 'maintenance_status': 'active', 'source': 'https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer'},
+    "BriefGuard": {"open_source": False, "pricing": "free", "license": "Proprietary", "maintenance_status": "active", "source": "https://briefguard.kasumi-lab.duckdns.org"},
     "Enhanciar": {"open_source": False, "pricing": "paid", "license": "Proprietary", "maintenance_status": "active", "source": "https://enhanciar.in"},
     "CodeRabbit": {"open_source": False, "pricing": "freemium", "license": "Proprietary", "maintenance_status": "active", "source": "https://coderabbit.ai/"},
     "Cover-Agent": {"open_source": True, "pricing": "free", "license": "AGPL-3.0", "maintenance_status": "active", "source": "https://github.com/Codium-ai/cover-agent"},

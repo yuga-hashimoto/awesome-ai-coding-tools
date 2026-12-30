@@ -3,22 +3,32 @@ name: Build Paper PDF
 on:
   push:
     branches: [main]
-    paths: ['paper/**']
+    paths: ['paper/**', '!.github/**', '!paper/main.pdf']
   pull_request:
     paths: ['paper/**']
+
+permissions:
+  contents: write
 
 jobs:
   build_latex:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Compile LaTeX manuscript
-        uses: xu-cheng/latex-action@v3
+        uses: xu-cheng/latex-action@v4
         with:
           working_directory: paper
           root_file: main.tex
       - name: Upload compiled PDF artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: codeai-atlas-draft-pdf
           path: paper/main.pdf
+      - name: Commit updated draft PDF on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f paper/main.pdf
+          git diff --cached --quiet || (git commit -m "docs(paper): update compiled v2-dev draft PDF [skip ci]" && git push)
